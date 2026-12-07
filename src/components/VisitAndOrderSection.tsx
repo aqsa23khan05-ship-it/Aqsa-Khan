@@ -35,7 +35,7 @@ export function VisitAndOrderSection() {
           <div className="lg:col-span-6 flex flex-col justify-between rounded-3xl overflow-hidden bg-[#FFD372]/35 border border-[#1B254B]/10">
             <div className="aspect-[16/9] w-full overflow-hidden bg-[#2B3D73]">
               <img
-                src="/src/assets/images/bakery_cafe_interior_1796673694679.jpg"
+                src="./src/assets/images/bakery_cafe_interior_1796673694679.jpg"
                 alt="Warm interior of The Bakers Factory bakery and cafe with pastry display counter"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"
